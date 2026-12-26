@@ -4,12 +4,12 @@
 
 Snap.Hutao.Extended 是独立维护的胡桃工具箱下游版本。Windows x64 用户请在 Releases 中下载以 `.exe` 结尾的 Deployment 安装器。
 
-## 版本 2.1.6.0
+## 版本 2.1.7.0
 
 | 文件 | GitHub Releases | Cloudflare R2 |
 | --- | --- | --- |
-| 安装器 1.0.5 | [下载 EXE](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.6.0/Snap.Hutao.Extended.Deployment_1.0.5_x64.exe) | [下载 EXE](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.Deployment_1.0.5_x64.exe) |
-| 客户端 2.1.6.0 | [下载 MSIX](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.6.0/Snap.Hutao.Extended_2.1.6.0_x64.msix) | [下载 MSIX](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended_2.1.6.0_x64.msix) |
+| 安装器 1.0.5 | [下载 EXE](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.7.0/Snap.Hutao.Extended.Deployment_1.0.5_x64.exe) | [下载 EXE](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.Deployment_1.0.5_x64.exe) |
+| 客户端 2.1.7.0 | [下载 MSIX](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.7.0/Snap.Hutao.Extended_2.1.7.0_x64.msix) | [下载 MSIX](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended_2.1.7.0_x64.msix) |
 
 两种下载方式提供相同文件。使用 `Get-FileHash -Algorithm SHA256 .\文件名` 与 [SHA256SUMS.txt](SHA256SUMS.txt) 核对。客户端包适合已配置信任和桌面版 VCLibs 的设备。首次使用时建议运行安装器，它从 R2 获取安装清单、所需依赖和客户端包。
 
@@ -17,10 +17,13 @@ Snap.Hutao.Extended 是独立维护的胡桃工具箱下游版本。Windows x64 
 
 - 安装器与客户端使用 SnapHutaoExtended 代码签名证书。首次安装将请求把 Dakang233 Root CA 及签发中间证书导入本机相应的证书存储。信任对设备所有用户生效，可能使该 CA 签发的其他证书也获得信任。请核对指纹，仅在信任发行者时继续。
 - 根证书 SHA-256 为 `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`。
-- Extended 有独立包身份。首次运行可选择导入旧数据库，建议提前备份。导入后需重新登录。
+- 请先退出所有版本的胡桃。只找到一个数据库时，应用会备份后接管。发现多个数据库时，核对路径、大小、修改时间再选择。兼容库直接使用，旧结构按需升级。账号记录会保留，服务仍可能要求重新验证。
+- 新库默认存放于 `文档\Hutao`。在卸载旧版本前，请确认使用的数据库已在包外。若旧版导入的副本中缺少账号，请选择记录完整的原库。不要用一份库覆盖另一份。[保留账号和数据库](https://docs.hutao.dakang233.com/zh/advanced/msix-migration.html)
 
 ### 文件来源
 
-此处仅提供已发布的签名安装包、少量用于比较分发速度的公开资源和校验值。`GenshinMetadata.CHS.hutaobin` 由 [Snap.Metadata](https://github.com/SnapHutaoExtended/Snap.Metadata) 构建，随附[元数据许可](LICENSE.Snap.Metadata)。`Talent.zip` 和 `UI_ItemIcon_106.png` 来自已发布的首次初始化资源，游戏图像版权归相应权利人所有。正常安装无需手动下载这三项资源。
+本次发布只包含签名安装器和客户端包。用于比较下载速度的三份样本保留在 [v2.1.6.0](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/tag/v2.1.6.0)。`GenshinMetadata.CHS.hutaobin` 由 [Snap.Metadata](https://github.com/SnapHutaoExtended/Snap.Metadata) 构建，随附[元数据许可](LICENSE.Snap.Metadata)。`Talent.zip` 和 `UI_ItemIcon_106.png` 来自已发布的首次初始化资源，游戏图像版权归相应权利人所有。正常安装无需手动下载这三项资源。
 
 For Windows x64, download the signed Deployment EXE under [Releases](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest). [Installation guide](https://docs.hutao.dakang233.com/en/quick-start.html). On first install, approval adds the private root and intermediate certificates to the machine stores for all users. Verify the SHA-256 fingerprint above and proceed only if you trust the issuer.
+
+[Keeping your accounts and databases](https://docs.hutao.dakang233.com/en/advanced/msix-migration.html) · Version 2.1.7.0 backs up your database before adopting it. Choose the original if an older import has incomplete records. Keep each copy when both contain new data.
