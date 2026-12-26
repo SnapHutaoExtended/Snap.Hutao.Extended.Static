@@ -1,3 +1,5 @@
+212baa9cc211bddf6c613f03c21c18028044cbf65356cae629fdb83394e972fd  Snap.Hutao.Extended.Deployment_1.0.6_x64.exe
+012b969dd4c4daed2c53ac129cdb385f43fe7fd9e46ca0d96b5aabf0753ac767  Snap.Hutao.Extended_2.1.8.0_x64.msix
 d496631d41763324c5737174fc5611bc6331654a6b85664fcab98db021c2b7c8  Snap.Hutao.Extended.Deployment_1.0.5_x64.exe
 b4fd4fbcbe578f45f33d0a90f7b043ae819a1abb428658ceb1b5d077de77e686  Snap.Hutao.Extended_2.1.7.0_x64.msix
 510af18275e3c220c31d2b59da6622086853daa905bee3f1e641e17a3e6e674e  Snap.Hutao.Extended_2.1.6.0_x64.msix
