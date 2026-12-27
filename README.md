@@ -4,12 +4,12 @@
 
 **胡桃非官方延续版（HutaoUE）** 由 SnapHutaoExtended 独立维护。Windows x64 用户请在 Releases 中下载以 `.exe` 结尾的 Deployment 安装器。
 
-## [2.1.8.0 Release](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/tag/v2.1.8.0)
+## [2.1.9.0 Release](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/tag/v2.1.9.0)
 
 | 文件 | GitHub Releases | Cloudflare R2 |
 | --- | --- | --- |
-| 安装器 1.0.6 | [下载 EXE](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.8.0/Snap.Hutao.Extended.Deployment_1.0.6_x64.exe) | [下载 EXE](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.Deployment_1.0.6_x64.exe) |
-| 客户端 2.1.8.0 | [下载 MSIX](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.8.0/Snap.Hutao.Extended_2.1.8.0_x64.msix) | [下载 MSIX](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended_2.1.8.0_x64.msix) |
+| 安装器 1.0.7 | [下载 EXE](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.9.0/Snap.Hutao.Extended.Deployment_1.0.7_x64.exe) | [下载 EXE](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.Deployment_1.0.7_x64.exe) |
+| 客户端 2.1.9.0 | [下载 MSIX](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.9.0/Snap.Hutao.Extended_2.1.9.0_x64.msix) | [下载 MSIX](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended_2.1.9.0_x64.msix) |
 
 两种下载方式提供相同文件。使用 `Get-FileHash -Algorithm SHA256 .\文件名` 与 [SHA256SUMS.txt](SHA256SUMS.txt) 核对。客户端包适合已配置信任和桌面版 VCLibs 的设备。首次使用时建议运行安装器，它从 R2 获取安装清单、所需依赖和客户端包。
 
